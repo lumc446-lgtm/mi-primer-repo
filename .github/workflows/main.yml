@@ -1,6 +1,11 @@
 name: Hola Mundo
-on: push
+on: 
+  push:
+    branches: ["main"]
 
 jobs:
   hola_mundo:
     runs-on: ubuntu-latest
+    steps:
+    - name: Saludar
+      run: echo "Hola Mundo"
